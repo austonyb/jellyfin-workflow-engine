@@ -1,0 +1,30 @@
+{
+  "workflows": {
+    "workflows/process-tv-recording.ts": {
+      "processTvRecordings": {
+        "workflowId": "workflow//workflows/process-tv-recording.ts//processTvRecordings"
+      }
+    }
+  },
+  "steps": {
+    "node_modules/.pnpm/workflow@4.0.1-beta.5_@aws-sdk+client-sts@3.921.0_next@15.5.4_react-dom@19.2.0_react@19_81870ae6cb619afddba090cf2c7f2232/node_modules/workflow/dist/stdlib.js": {
+      "fetch": {
+        "stepId": "step//node_modules/.pnpm/workflow@4.0.1-beta.5_@aws-sdk+client-sts@3.921.0_next@15.5.4_react-dom@19.2.0_react@19_81870ae6cb619afddba090cf2c7f2232/node_modules/workflow/dist/stdlib.js//fetch"
+      },
+      "sleep": {
+        "stepId": "step//node_modules/.pnpm/workflow@4.0.1-beta.5_@aws-sdk+client-sts@3.921.0_next@15.5.4_react-dom@19.2.0_react@19_81870ae6cb619afddba090cf2c7f2232/node_modules/workflow/dist/stdlib.js//sleep"
+      }
+    },
+    "node_modules/.pnpm/workflow@4.0.1-beta.5_@aws-sdk+client-sts@3.921.0_next@15.5.4_react-dom@19.2.0_react@19_81870ae6cb619afddba090cf2c7f2232/node_modules/workflow/dist/internal/builtins.js": {
+      "__builtin_response_array_buffer": {
+        "stepId": "__builtin_response_array_buffer"
+      },
+      "__builtin_response_json": {
+        "stepId": "__builtin_response_json"
+      },
+      "__builtin_response_text": {
+        "stepId": "__builtin_response_text"
+      }
+    }
+  }
+}
